@@ -1,4 +1,3 @@
-## Vec2d
 A 2 dimensional vector data structure.
 **I highly recommend reading the [instantiation](https://github.com/hamolicious/Vector-Class/wiki/Instantiation) page before anything else to get an understanding of what `*args` will take**
 
