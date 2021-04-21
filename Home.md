@@ -1,1 +1,9 @@
 Welcome to the Vector-Class documentation!
+
+## Contents
+- [Home](https://github.com/hamolicious/Vector-Class/wiki)
+- [Instantiation](https://github.com/hamolicious/Vector-Class/wiki/Instantiation)
+- [Vec2d](https://github.com/hamolicious/Vector-Class/wiki/Vec2d)
+- [Vec3d](https://github.com/hamolicious/Vector-Class/wiki/Vec3d)
+
+
