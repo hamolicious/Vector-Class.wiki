@@ -6,5 +6,6 @@ Welcome to the Vector-Class documentation!
 - [Math](https://github.com/hamolicious/Vector-Class/wiki/Math)
 - [Vec2d](https://github.com/hamolicious/Vector-Class/wiki/Vec2d)
 - [Vec3d](https://github.com/hamolicious/Vector-Class/wiki/Vec3d)
+- [Color](https://github.com/hamolicious/Vector-Class/wiki/Color)
 
 
