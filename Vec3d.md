@@ -38,5 +38,8 @@ A 3 dimensional vector data structure.
 | `div(*args)` | divides each element with the passed in elements |
 | `linear_interpolate(*args, t=0.5)` | linearly interpolates the vector to the passed in values |
 | `dot_product(*args)` | returns the dot product to the passed in values |
+| `rotate_x(a)` | rotates the vector around the origin (0, 0, 0) by `a` radians degrees |
+| `rotate_y(a)` | rotates the vector around the origin (0, 0, 0) by `a` radians degrees  |
+| `rotate_z(a)` | rotates the vector around the origin (0, 0, 0) by `a` radians degrees  |
 
 
