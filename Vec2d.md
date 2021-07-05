@@ -24,6 +24,7 @@ A 2 dimensional vector data structure.
 | `copy()` | returns a copy of the vector |
 | `clear()` | sets all elements to 0 |
 | `dist_sqrt(*args)` | returns the distance to the passed in vector (uses `sqrt`) |
+| `rotate(a)` | rotate the vector in place around the origin by `a` radians |
 | `dist(*args)` | returns the distance squared to the passed in vector (does not use `sqrt` so will be much faster) |
 | `get_heading_angle()` | returns the heading angle (in radians) |
 | `get_magnitude()` | same as `length` |
