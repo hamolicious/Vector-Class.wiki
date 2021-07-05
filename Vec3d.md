@@ -28,6 +28,7 @@ A 3 dimensional vector data structure.
 | `copy()` | returns a copy of the vector |
 | `clear()` | sets all elements to 0 |
 | `dist_sqrt(*args)` | returns the distance to the passed in vector (uses `sqrt`) |
+| `cross_product(*args)` | calculate the Cross Product of 2 vectors |
 | `dist(*args)` | returns the distance squared to the passed in vector (does not use `sqrt` so will be much faster) |
 | `get_magnitude()` | same as `length` |
 | `normalise()` | normalises the vector in place |
