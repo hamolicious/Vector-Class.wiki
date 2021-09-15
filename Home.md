@@ -1,3 +1,5 @@
+# RE_WRITE IN PROGRESS DUE TO 1.6.10 UPDATE
+
 Welcome to the Vector-Class documentation!
 
 ## Contents
